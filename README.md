@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @srushtibhambere
-- 👀 I’m interested in development economics and macroeconomics.
+- 👀 I’m interested in development economics.
 - 🌱 I’m currently learning R, Stata and Python
 - 📫 How to reach me srushtiforwork@gmail.com
 - 😄 Pronouns: she/her
